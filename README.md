@@ -47,12 +47,12 @@ Total: **59,410** lines of code across **416** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-16 | 0 | 0 | 0 | 0 | 1 | 0 |
-| 90d | 2026-09-16 | 0 | 0 | 0 | 0 | 2 | 0 |
-| last180d | 2026-06-18 | 0 | 0 | 1 | 0 | 3 | 0 |
-| 360d | 2025-12-20 | 49 | 115 | 1 | 11 | 6 | 386 |
-| last720d | 2024-12-25 | 49 | 115 | 1 | 11 | 6 | 389 |
+| 30d | 2026-11-16 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-17 | 0 | 0 | 0 | 0 | 1 | 0 |
+| 90d | 2026-09-17 | 0 | 0 | 0 | 0 | 2 | 0 |
+| last180d | 2026-06-19 | 0 | 0 | 1 | 0 | 3 | 0 |
+| 360d | 2025-12-21 | 49 | 115 | 1 | 11 | 6 | 386 |
+| last720d | 2024-12-26 | 49 | 115 | 1 | 11 | 6 | 389 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for openharness lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T19:30:06Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T14:25:13Z._
